@@ -3,12 +3,12 @@
    Usage:  node tests/run_all.js          (everything, about a minute)
            node tests/run_all.js quick    (syntax, balance, guide, short fuzz)
            node tests/run_all.js play human    (pick sections)
-   Sections: syntax balance learn variants inject play paths human checks guide stress fuzz
+   Sections: syntax balance learn variants inject ev def fill omp tool play paths human checks guide stress fuzz
    Exit code 0 = all passed. */
 global.window=global.window||{};
 const path=require('path'),fs=require('fs'),vm=require('vm'),{execFileSync}=require('child_process');
-const ALL=['syntax','balance','learn','variants','inject','ev','def','fill','omp','play','paths','human','checks','guide','stress','fuzz'];
-let want=process.argv.slice(2);if(!want.length)want=ALL;if(want.includes('quick'))want=['syntax','balance','learn','guide','fuzz'];
+const ALL=['syntax','balance','learn','variants','inject','ev','def','fill','omp','tool','play','paths','human','checks','guide','stress','fuzz'];
+let want=process.argv.slice(2);if(!want.length)want=ALL;if(want.includes('quick'))want=['syntax','balance','learn','tool','guide','fuzz'];
 const results=[];let failed=0;const T0=Date.now();
 function report(section,name,ok,detail=''){results.push({ok});if(!ok)failed++;console.log(`${ok?'PASS':'FAIL'}  ${section.padEnd(8)} ${name}${detail?'  — '+detail:''}`);}
 const quiet=fn=>{const l=console.log;console.log=()=>{};try{return fn();}finally{console.log=l;}};
@@ -298,6 +298,8 @@ for(const [sec,file,marker] of [['checks','qa2.js','ALL CHECKS PASSED'],['guide'
 
 if(want.includes('stress')){const {CAMP}=env.env.api;let total=0,bad=0;for(let ci=0;ci<CAMP.length;ci++)for(let k=0;k<20;k++)for(const tier of [0,1,2]){total++;if(!quiet(()=>env.play(ci,tier)).ok)bad++;}
   report('stress',`${total} randomized playthroughs`,bad===0,bad?bad+' failed':'');}
+
+if(want.includes('tool'))require('./tool_test.js')(report);/* Build my setup (2.25.0): the field tool */
 
 if(want.includes('fuzz')){const {boot}=require('./qa_mock.js');const ids=[...html.matchAll(/<button[^>]*id="([^"$]+)"/g)].map(m=>m[1]);let crashes=0;const errs=[];const runs=want.length<=4?20:60;
   for(let run=0;run<runs;run++){const {api}=boot();const {$,CAMP,S}=api;api.setTier(run%3);api.loadCampaign(run%CAMP.length);

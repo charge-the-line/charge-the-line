@@ -107,6 +107,31 @@ button{min-height:48px}
   .overlay .box{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:18px;max-width:460px;width:100%;margin:auto}
   .overlay h2{font-size:28px;margin:0 0 8px;font-weight:600} .overlay p{font-size:16px;line-height:1.5;color:#cfd2d6;margin:0 0 12px}
   .overlay .big{font-family:"Saira Condensed";font-size:56px;font-weight:700;color:var(--yellow);line-height:1}
+  /* Build my setup (2.25.0): a field tool. Daylight contrast whatever the phone's setting is: white on black, bold edges, 56 px controls. */
+  #toolov{background:#000;--panel:#000;--deck:#000;--deck2:#14181d;--line:#9aa5b1;--ink:#fff;--soft:#e6ebf0;--muted:#e6ebf0;--text:#fff}
+  #toolov .bms{background:#000;border:0;border-radius:0;padding:4px 2px 24px;color:#fff;max-width:480px}
+  #toolov button{min-height:56px;min-width:56px;margin:0;background:#000;color:#fff;border:2px solid #fff;border-radius:0;font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:19px;letter-spacing:.5px}
+  #toolov .bbar{display:flex;align-items:center;gap:8px;margin:0 0 6px} #toolov .bbar h2{flex:1;margin:0;font-size:26px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:#f0b323;line-height:1.05} #toolov .bbar button{padding:8px 12px;text-transform:uppercase}
+  #toolov .blab{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:16px;letter-spacing:1.5px;text-transform:uppercase;color:#e6ebf0;margin:16px 0 8px;display:flex;align-items:center;gap:8px;flex-wrap:wrap} #toolov .blab::after{content:"";flex:1;min-width:20px;height:2px;background:#6b7480}
+  #toolov .bchips{display:flex;flex-wrap:wrap;gap:8px} #toolov .bchip{padding:8px 14px;text-transform:uppercase} #toolov .bchip.on,#toolov .bgo{background:#f0b323!important;border-color:#f0b323!important;color:#141000!important}
+  #toolov .bnote{font-size:15px;line-height:1.4;color:#e6ebf0;margin:8px 0 0} #toolov .bhead{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:21px;margin:14px 0 6px;line-height:1.15}
+  #toolov .bchain{border-left:8px solid #f0b323;margin-left:6px;padding-left:10px;display:flex;flex-direction:column;gap:8px}
+  #toolov .bnode{display:block;width:100%;text-align:left;padding:10px 12px;border-left:6px solid #f0b323;background:#0a0c0f;margin:0 0 8px} #toolov .bchain .bnode{margin:0} #toolov .bnode.me{background:#1c1700;border-color:#f0b323}
+  #toolov .bnode span{display:block} #toolov .bnode .bk{font-size:15px;letter-spacing:1.5px;text-transform:uppercase;color:#f0b323} #toolov .bnode .bv{font-size:22px;font-weight:700;text-transform:uppercase;line-height:1.15}
+  #toolov .bnode .bs{font-family:"Atkinson Hyperlegible",system-ui,sans-serif;font-weight:400;font-size:15px;letter-spacing:0;color:#e6ebf0;line-height:1.35;margin-top:2px}
+  #toolov .bhose{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:19px;letter-spacing:.5px;text-transform:uppercase}
+  #toolov .bstep{display:inline-flex;align-items:center;gap:8px} #toolov .bstep button{font-size:28px;line-height:1;padding:0;width:64px} #toolov .bstep b{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-size:24px;font-weight:700;min-width:104px;text-align:center}
+  #toolov .bgo{display:block;width:100%;margin-top:16px;font-size:24px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;padding:14px 10px} #toolov .bgo.alt{background:#000!important;color:#fff!important;border-color:#fff!important;font-size:20px;margin-top:10px} #toolov .brow2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  #toolov .bfoot{font-size:15px;line-height:1.4;color:#e6ebf0;border-top:2px solid #6b7480;padding-top:10px;margin:16px 0 0}
+  #toolov .btiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px} #toolov .btile{border:2px solid #fff;padding:8px 2px;text-align:center;min-width:0}
+  #toolov .btile .bnum{color:#fff;font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:36px;line-height:1;font-variant-numeric:tabular-nums} #toolov .btile .bnum.sm{font-size:27px;line-height:36px}
+  #toolov .btile .bu{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:600;font-size:14px;letter-spacing:.8px;text-transform:uppercase;color:#e6ebf0;margin-top:3px}
+  #toolov .bline{border:2px solid #fff;padding:8px 10px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:baseline;margin-top:8px} #toolov .bline .bnm{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:20px;letter-spacing:.5px;text-transform:uppercase}
+  #toolov .bline .bbig{color:#fff;font-family:"Saira Condensed","Arial Narrow",sans-serif;font-weight:700;font-size:28px;text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums} #toolov .bhow{grid-column:1/-1;font-size:15px;line-height:1.4;color:#e6ebf0;font-weight:400}
+  #toolov .bwarn{border:2px solid #f0b323;color:#f0b323;padding:9px 10px;font-weight:700;font-size:16px;line-height:1.35;margin-top:8px} #toolov .bwarn .best{font-weight:400}
+  #toolov .bcond{border:2px solid #7cc0ff;color:#e6f2ff;padding:9px 10px;font-size:15px;line-height:1.4;margin-top:8px} #toolov .bcond b{font-family:"Saira Condensed","Arial Narrow",sans-serif;font-size:17px;letter-spacing:1px;text-transform:uppercase;color:#7cc0ff}
+  #toolov .bcond.heat{border-color:#ff9a70} #toolov .bcond.heat b{color:#ff9a70} #toolov .bcond.wind{border-color:#a9cf6a} #toolov .bcond.wind b{color:#a9cf6a}
+  #toolov .bfig{border-top:1px solid #6b7480;padding:8px 0;font-size:16px;line-height:1.4} #toolov .bfig b{display:block;font-family:"Saira Condensed","Arial Narrow",sans-serif;font-size:17px;letter-spacing:.8px;text-transform:uppercase;color:#f0b323} #toolov .bfig .bhow{display:block} #toolov .pc-tag{font-size:15px;background:#14181d;color:#fff;border:1px solid #9aa5b1} #toolov .blink{display:inline-flex;align-items:center;min-height:44px;color:#f0b323;font-weight:700}
   .scen{display:block;width:100%;text-align:left;margin-bottom:8px;padding:12px 14px;position:relative;background:var(--panel);border:0;border-left:4px solid var(--acc);border-radius:6px}
   #menu h3{font-family:"Saira Condensed",sans-serif;font-weight:600;font-size:14px;letter-spacing:2.5px;text-transform:uppercase;color:var(--soft);margin:18px 0 8px;display:flex;align-items:center;gap:10px}#menu h3:after{content:"";flex:1;height:1px;background:var(--line)}
   .scen b{display:block;font-family:"Saira Condensed";font-size:20px;font-weight:600;margin-bottom:2px} .scen span{font-size:15px;color:var(--muted)}
@@ -254,7 +279,7 @@ button{min-height:48px}
   <p>You're the driver/operator on Engine 10-2. Get the crew water, keep it coming, and don't hurt the pump.</p>
   <table class="pc-table" style="margin-bottom:12px"><tr><td class="l">Crack +</td><td>a quarter turn open</td></tr><tr><td class="l">Gate −</td><td>a quarter turn closed</td></tr><tr><td class="l">Snap open</td><td>wide open: water hammer</td></tr></table>
   <p style="font-size:15px;color:var(--muted)">Guided shows every step. Recall hides the checklist. Chaos adds things going wrong. Tap <b>Panel guide</b> any time to learn a control.</p>
-  <p style="font-size:15px;color:var(--muted)">Version 2.24.1 · Training aid only. Your SOPs and the preconnect chart on the rig are the real numbers.</p>
+  <p style="font-size:15px;color:var(--muted)">Version 2.25.0 · Training aid only. Your SOPs and the preconnect chart on the rig are the real numbers.</p>
   <div style="display:flex;gap:8px"><button class="warn" id="b-start" style="flex:1;font-size:18px">Start</button><button id="b-howmore">How to play</button></div>
 </div></div>
 <div class="overlay hidden" id="howov" style="z-index:14"><div class="box">
@@ -272,18 +297,24 @@ button{min-height:48px}
 
 <div class="overlay hidden" id="menu"><div class="box">
   <div style="display:flex;justify-content:space-between;align-items:center;margin:0 0 6px"><a href="../" style="display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:700;letter-spacing:.5px;color:#ff8a3d;text-decoration:none;margin:0">◂ PRECONNECT</a><a href="../feedback.html?from=ctl" style="display:inline-flex;align-items:center;min-height:44px;padding:0 4px;font-size:15px;font-weight:700;color:#9aa3ad;text-decoration:none">Feedback</a><button class="gear" id="h-set" style="margin-left:12px">Settings</button></div>
-  <div style="margin:4px 0 10px"><div class="brand" style="font-size:34px;letter-spacing:3px;padding:0">CHARGE THE LINE</div><h1 style="font-size:19px;font-weight:400;font-family:'Atkinson Hyperlegible',system-ui,sans-serif;margin:2px 0 0">Water on the fire, pressure in the line. <span style="font-size:14px;color:var(--muted)">v2.24.1</span></h1></div>
+  <div style="margin:4px 0 10px"><div class="brand" style="font-size:34px;letter-spacing:3px;padding:0">CHARGE THE LINE</div><h1 style="font-size:19px;font-weight:400;font-family:'Atkinson Hyperlegible',system-ui,sans-serif;margin:2px 0 0">Water on the fire, pressure in the line. <span style="font-size:14px;color:var(--muted)">v2.25.0</span></h1></div>
   <button id="b-resume" class="warn hidden" style="width:100%;margin-bottom:8px;font-size:17px">Resume current scenario</button>
   <div class="card rdy" id="rdy"><div class="flex"><div><div class="small">Your readiness</div><b id="rdy-t" style="display:block;font-family:'Saira Condensed';font-size:22px;line-height:1.05"></b><div class="stat" id="rdy-s" style="margin-top:2px"></div></div><div class="sp"></div><div class="num" id="rdy-n"></div></div><div style="height:8px;margin-top:10px;background:var(--line,#2a2f37);border-radius:4px;overflow:hidden"><div id="rdy-bar" style="height:100%;width:0;background:var(--acc);transition:width .6s ease-out"></div></div></div>
   <div class="card"><div class="small">What this is</div><p style="margin:4px 0 0;font-size:15px;line-height:1.45">Pump operations on Engine 10-2: fourteen scenarios including six Real Saves from published accounts, a pump lesson, five quick drills ending in Pump math, and a guide to every control on the panel. Guided shows every step, Recall makes you remember it, Chaos breaks things. <b>Your SOPs and your rig come first.</b></p></div>
   <button class="scen" id="b-lesson" style="margin-bottom:10px"><b>The lesson</b><span>Pump operations in 12 slides, each with a check · about 10 minutes</span></button>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 12px"><button id="b-drills">Quick drills</button><button id="b-progress">My progress</button><button id="b-gindex" class="guidebtn">Panel guide</button><button id="b-howto">How to play</button></div>
+  <button class="scen" id="b-tool" style="margin-bottom:12px"><b>Build my setup</b><span>Field tool: build the setup in front of you and see what the gauges should read. Not scored.</span></button>
   <div class="sec">Difficulty</div>
   <div class="tiers"><button data-tier="0">Guided</button><button data-tier="1">Recall</button><button data-tier="2">Chaos</button></div>
   <p class="tierhelp" id="tierhelp"></p>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:0 0 12px"><button id="b-std">Layouts: varied</button><button id="b-inst">Instructor mode: off</button></div>
   <div class="sec">Scenarios</div>
   <div id="scenlist"></div>
+</div></div>
+
+<div class="overlay hidden" id="toolov" style="z-index:12"><div class="box bms">
+  <div class="bbar"><h2 id="tool-ttl">Build my setup</h2><button data-pc-set aria-label="Settings" title="Settings">⚙</button><button id="tool-close">Close</button></div>
+  <div id="tool-body"></div>
 </div></div>
 
 <div class="overlay hidden" id="progov"><div class="box">
@@ -1094,7 +1125,7 @@ $('dh-flush').onclick=()=>{if(!CAMP[S.camp].dryHyd||S.flushT>0)return;if(!S.dhCl
 
 /* ===== progress / spacing ===== */
 const KEY='e102-pump-trainer';const INT=[1,3,7,14,30];
-function load(){let p=null;try{p=JSON.parse(localStorage.getItem(KEY));}catch(e){}if(!p||typeof p!=='object'||Array.isArray(p))p={};if(typeof p.name!=='string')p.name='';if(!p.scen||typeof p.scen!=='object'||Array.isArray(p.scen))p.scen={};if(!p.math||typeof p.math!=='object')p.math={right:0,total:0};p.math.right=+p.math.right||0;p.math.total=+p.math.total||0;for(const f of ['log','extra'])if(p[f]!==undefined)p[f]=Array.isArray(p[f])?p[f].filter(r=>r&&typeof r==='object'):[];
+function load(){let p=null;try{p=JSON.parse(localStorage.getItem(KEY));}catch(e){}if(!p||typeof p!=='object'||Array.isArray(p))p={};if(typeof p.name!=='string')p.name='';if(!p.scen||typeof p.scen!=='object'||Array.isArray(p.scen))p.scen={};if(!p.math||typeof p.math!=='object')p.math={right:0,total:0};p.math.right=+p.math.right||0;p.math.total=+p.math.total||0;for(const f of ['log','extra'])if(p[f]!==undefined)p[f]=Array.isArray(p[f])?p[f].filter(r=>r&&typeof r==='object'):[];if(p.tool!==undefined&&(!p.tool||typeof p.tool!=='object'||Array.isArray(p.tool)))delete p.tool;
   if(p.extra)p.extra.forEach(r=>{if(r.kind==='drill'&&r.id==='tank')r.id='math';});/* 2.24.0: Tank time runs belong to Pump math now (one record, the best kept) */return p;}/* wrong-shape data (a bad backup) never bricks the page */
 function save(p){try{localStorage.setItem(KEY,JSON.stringify(p));}catch(e){}}
 function recordClear(i,score){const p=load();const s=p.scen[i]||{level:0,best:0,runs:0,last:null,tier:0};s.runs++;s.best=Math.max(s.best,score);s.last=new Date().toISOString();s.tier=Math.max(s.tier,TIER);s.level=score>=70?Math.min(INT.length-1,s.level+1):0;p.scen[i]=s;p.log=(p.log||[]).concat([pcDrillStamp({i,score,tier:TIER,d:new Date().toISOString(),v:S.variant||undefined,inst:(S.injects&&S.injects.length)?1:undefined})]).slice(-500);save(p);}
@@ -1133,7 +1164,7 @@ $('b-export').onclick=()=>{const p=load();if(pcProfile().name)p.name=pcProfile()
 
 /* ===== version, reporting, offline ===== */
 const pca=(f,...a)=>{try{const P=typeof window!=='undefined'&&window.PCA;if(P&&P[f])return P[f](...a);}catch(e){}};
-const APP_VERSION='2.24.1';
+const APP_VERSION='2.25.0';
 /* Screen wake lock (Milestone 1): keeps the phone from dimming or locking during a timed skill.
    On only while an activity runs: keepAwake(true) when it starts, keepAwake(false) back at the menu or on the result screen. */
 const WAKE={s:null,want:false};
@@ -1617,12 +1648,208 @@ $('b-inst').onclick=()=>{INST=!INST;const p=load();p.inst=INST;save(p);instSync(
 function stdSync(){const std=!!load().std;$('b-std').textContent='Layouts: '+(std?'standard':pcDrill()?'standard (Drill Night)':'varied');$('b-std').classList.toggle('on',std||!!pcDrill());}
 $('b-std').onclick=()=>{const p=load();p.std=!p.std;save(p);stdSync();};
 
+/* ===== Build my setup (2.25.0, milestone B1): a field tool, not a scored activity. One rig: source, supply hose, pump, discharges.
+   Every number is an estimate from standard friction-loss formulas; "How figured" lists each formula and coefficient for review.
+   Nothing here is recorded as an activity (Charge the Line stays at 20) and nothing typed ever leaves the phone: the tool has no text field. ===== */
+const BMS_FRAME='An aid for a trained operator. Never a substitute for your gauges, your SOPs or your officer.';
+const BMS_C={1.5:24,1.75:15.5,2:8,2.5:2,3:0.8,4:0.2,5:0.08};      /* FL = C × (gpm/100)² × (ft/100): the simulator's FLC plus 1½", 2" and 4" */
+const BMS_SUCT={4.5:0.1,6:0.05};                                    /* hard suction hose */
+const BMS_GRADE=0.5,BMS_FLOOR=5;                                    /* 5 psi per 10 ft and 5 psi per floor: one figure everywhere (0.434 psi/ft sits behind it) */
+const BMS_FILL={off:0,crack:40,open:150};                           /* gpm through the tank fill: the simulator's modeled figures */
+const BMS_CAPS={blue:[1500,2500,'Blue','1,500 or more'],green:[1000,1499,'Green','1,000 to 1,499'],orange:[500,999,'Orange','500 to 999'],red:[250,499,'Red','under 500']};   /* gpm at 20 psi residual, by cap color */
+const BMS_LIFT={5:1,10:1,15:0.7,20:0.6};                            /* share of rated capacity by lift, to confirm */
+const BMS_NOZ=(()=>{const tip=(d,np)=>Math.round(29.7*d*d*Math.sqrt(np)/5)*5;const o={};
+  [95,125,150,185,200,250].forEach(g=>o['f'+g]={k:'fog',gpm:g});
+  [['s78',0.875,'⅞"'],['s1516',0.9375,'15/16"'],['s1',1,'1"'],['s118',1.125,'1⅛"'],['s114',1.25,'1¼"']].forEach(([k,d,t])=>o[k]={k:'sb',d,np:50,gpm:tip(d,50),tip:t});
+  [['m138',1.375,'1⅜"'],['m112',1.5,'1½"'],['m134',1.75,'1¾"'],['m2',2,'2"']].forEach(([k,d,t])=>o[k]={k:'ms',d,np:80,gpm:tip(d,80),tip:t});
+  [500,750,1000,1250].forEach(g=>o['mf'+g]={k:'mf',gpm:g,np:100});return o;})();
+const BMS_HAND=['f95','f125','f150','f185','f200','f250','s78','s1516','s1','s118','s114'],BMS_MASTER=['m138','m112','m134','m2','mf500','mf750','mf1000','mf1250'];
+const BMS_RIGS={e102:{name:'Engine 10-2',rated:1250,tank:800,ttp:500,fog:75,suct:6,max:300,ms:25,wye:10,stand:25,
+    pre:[{t:'hand',dia:1.75,len:200,noz:'f150',np:75},{t:'hand',dia:2.5,len:200,noz:'s118'},{t:'hand',dia:1.75,len:250,noz:'s1516'}]},
+  gen:{name:'Generic engine',rated:1250,tank:750,ttp:500,fog:100,suct:6,max:0,ms:25,wye:10,stand:25,pre:[]}};
+const BMS_DIA={1.5:'1½"',1.75:'1¾"',2:'2"',2.5:'2½"',3:'3"',4:'4"',5:'5"'};
+const BMS_GR=[-50,-25,-10,0,10,25,50];
+const bmsN=n=>Math.round(n).toLocaleString('en-US');
+function bmsRig(s){const b=BMS_RIGS[s.rig]||BMS_RIGS.gen;if(s.rig!=='gen')return b;return Object.assign({},b,{rated:s.rated,tank:s.tank,suct:s.rated<1000?4.5:6});}
+function bmsDefault(){return {rig:'e102',rated:1250,tank:750,src:{t:'hyd',cap:'green',stat:60,statSet:false,dia:5,len:100,n:1,grade:0,lift:10},lines:[Object.assign({floor:1,grade:0},BMS_RIGS.e102.pre[0])],cond:{cold:false,heat:false,wind:0},recirc:'crack'};}
+function bmsNewLine(t,rig){const f=rig.fog;return {hand:{t:'hand',dia:1.75,len:200,noz:'f150',np:f,floor:1,grade:0},deck:{t:'deck',noz:'m112'},mon:{t:'mon',dia:3,len:150,n:1,noz:'m112',grade:0},
+  wye:{t:'wye',sdia:2.5,slen:150,dia:1.75,len:100,noz:'f150',np:f,floor:1,grade:0},fdc:{t:'fdc',posted:150,gpm:500},stand:{t:'stand',floor:5,dia:1.75,len:150,noz:'f150',np:f,sdia:2.5,sn:1,slen:100}}[t];}
+/* a setup read from storage, a backup or a tap is always forced back onto the allowed values, so a bad one can never break the page */
+function bmsFix(s){if(!s||typeof s!=='object'||Array.isArray(s))s=bmsDefault();
+  const pick=(v,list,def)=>list.includes(v)?v:def,num=v=>{v=+v;return Number.isFinite(v)?v:NaN;},
+    len=(v,min,max,def)=>{v=num(v);if(Number.isNaN(v))return def;v=v<50?25:Math.round(v/50)*50;return Math.min(max,Math.max(min,v));},int=(v,lo,hi,def,st)=>{v=num(v);if(Number.isNaN(v))return def;return Math.min(hi,Math.max(lo,Math.round(v/st)*st));};
+  const o={rig:pick(s.rig,['e102','gen'],'e102'),rated:pick(num(s.rated),[750,1000,1250,1500,2000],1250),tank:pick(num(s.tank),[500,750,1000,1500],750)};const rig=bmsRig(o);
+  const S=s.src&&typeof s.src==='object'?s.src:{};
+  o.src={t:pick(S.t,['hyd','draft','tank'],'hyd'),cap:pick(S.cap,Object.keys(BMS_CAPS),'green'),stat:int(S.stat,30,150,60,5),statSet:!!S.statSet,dia:pick(num(S.dia),[2.5,3,4,5],5),len:len(S.len,25,2000,100),n:pick(num(S.n),[1,2],1),grade:pick(num(S.grade),BMS_GR,0),lift:pick(num(S.lift),[5,10,15,20],10)};
+  const hn=L=>{const noz=pick(L.noz,BMS_HAND,'f150');return {noz,np:BMS_NOZ[noz].k==='fog'?pick(num(L.np),[100,75,50],rig.fog):undefined};};
+  const fixL=L=>{if(!L||typeof L!=='object')return null;const t=L.t;
+    if(t==='hand')return Object.assign({t,dia:pick(num(L.dia),[1.5,1.75,2,2.5,3],1.75),len:len(L.len,50,1000,200)},hn(L),{floor:int(L.floor,1,40,1,1),grade:pick(num(L.grade),BMS_GR,0)});
+    if(t==='deck')return {t,noz:pick(L.noz,BMS_MASTER,'m112')};
+    if(t==='mon')return {t,dia:pick(num(L.dia),[2.5,3,4,5],3),len:len(L.len,50,1000,150),n:pick(num(L.n),[1,2],1),noz:pick(L.noz,BMS_MASTER,'m112'),grade:pick(num(L.grade),BMS_GR,0)};
+    if(t==='wye')return Object.assign({t,sdia:pick(num(L.sdia),[2.5,3],2.5),slen:len(L.slen,50,1000,150),dia:pick(num(L.dia),[1.5,1.75,2],1.75),len:len(L.len,50,400,100)},hn(L),{floor:int(L.floor,1,40,1,1),grade:pick(num(L.grade),BMS_GR,0)});
+    if(t==='fdc')return {t,posted:int(L.posted,100,200,150,25),gpm:pick(num(L.gpm),[250,500,750,1000],500)};
+    if(t==='stand')return Object.assign({t,floor:int(L.floor,1,40,5,1),dia:pick(num(L.dia),[1.75,2,2.5],1.75),len:len(L.len,50,400,150)},hn(L),{sdia:pick(num(L.sdia),[2.5,3],2.5),sn:pick(num(L.sn),[1,2],1),slen:len(L.slen,50,600,100)});
+    return null;};
+  o.lines=(Array.isArray(s.lines)?s.lines:[]).map(fixL).filter(Boolean).slice(0,6);
+  const C=s.cond&&typeof s.cond==='object'?s.cond:{};o.cond={cold:!!C.cold,heat:!!C.heat,wind:pick(num(C.wind),[0,1,2],0)};o.recirc=pick(s.recirc,['off','crack','open'],'crack');return o;}
+const bmsFL=(dia,gpm,len)=>BMS_C[dia]*Math.pow(gpm/100,2)*(len/100);
+function bmsNozTxt(L,rig){const N=BMS_NOZ[L.noz];return N.k==='fog'?`fog ${N.gpm} @ ${L.np||rig.fog}`:N.k==='mf'?`fog ${bmsN(N.gpm)} @ 100`:`${N.tip} tip`;}
+function bmsLineName(L,rig){const D=BMS_DIA,ft=n=>bmsN(n)+' ft';
+  return L.t==='hand'?`${D[L.dia]} · ${ft(L.len)} · ${bmsNozTxt(L,rig)}`:L.t==='deck'?`Deck gun · ${bmsNozTxt(L,rig)}`:L.t==='mon'?`Ground monitor · ${L.n===2?'two ':''}${D[L.dia]} · ${ft(L.len)} · ${bmsNozTxt(L,rig)}`
+    :L.t==='wye'?`Wye · ${D[L.sdia]} ${ft(L.slen)} to two ${D[L.dia]} ${ft(L.len)} · ${bmsNozTxt(L,rig)}`:L.t==='fdc'?`Sprinkler FDC · ${L.posted} psi`:`Standpipe · floor ${L.floor} · ${D[L.dia]} ${ft(L.len)} · ${bmsNozTxt(L,rig)}`;}
+const bmsShort=L=>({hand:BMS_DIA[L.dia]+' line',deck:'Deck gun',mon:'Monitor',wye:'Wyed lines',fdc:'Sprinkler FDC',stand:'Standpipe'}[L.t]);
+/* one discharge: its flow and the parts of its pressure, each [label, psi, how it was figured] */
+function bmsLine(L,rig){const P=[],N=BMS_NOZ[L.noz]||{},np=N.k==='fog'?(L.np||rig.fog):N.np,tipL=N.k==='sb'||N.k==='ms'?'tip':'nozzle';let gpm=N.gpm||0;
+  const hose=(lab,dia,q,len,n)=>{const f=bmsFL(dia,q/(n||1),len);P.push([lab,f,`${BMS_C[dia]} × (${bmsN(q/(n||1))} ÷ 100)² × (${len} ÷ 100)`+(n===2?', two lines each carrying half':'')]);};
+  const height=(floor,grade)=>{if(floor>1)P.push([`for floor ${floor}`,(floor-1)*BMS_FLOOR,`${floor-1} floor${floor>2?'s':''} up × ${BMS_FLOOR}`]);if(grade)P.push([`for ${Math.abs(grade)} ft ${grade>0?'up':'down'}`,grade*BMS_GRADE,`${Math.abs(grade)} ft × 5 psi per 10 ft`]);};
+  if(L.t==='hand'){P.push([tipL,np,'nozzle pressure']);hose('hose',L.dia,gpm,L.len);height(L.floor,L.grade);}
+  else if(L.t==='deck'){P.push([tipL,np,'nozzle pressure']);P.push(['device',rig.ms,'master stream device']);}
+  else if(L.t==='mon'){P.push([tipL,np,'nozzle pressure']);P.push(['device',rig.ms,'master stream device']);hose('hose',L.dia,gpm,L.len,L.n);if(L.n===2&&gpm>=350)P.push(['siamese',rig.wye,'siamese at 350 gpm or more']);height(1,L.grade);}
+  else if(L.t==='wye'){const one=gpm;gpm=one*2;P.push([tipL,np,'nozzle pressure']);hose('attack hose',L.dia,one,L.len);if(gpm>=350)P.push(['wye',rig.wye,'wye at 350 gpm or more']);hose('supply hose',L.sdia,gpm,L.slen);height(L.floor,L.grade);}
+  else if(L.t==='fdc'){gpm=L.gpm;P.push(['at the FDC',L.posted,'150 psi unless the sign says otherwise']);}
+  else if(L.t==='stand'){P.push([tipL,np,'nozzle pressure']);hose('attack hose',L.dia,gpm,L.len);P.push(['standpipe',rig.stand,'riser and fittings']);height(L.floor,0);hose('hose to the FDC',L.sdia,gpm,L.slen,L.sn);if(L.sn===2&&gpm>=350)P.push(['siamese',rig.wye,'siamese at 350 gpm or more']);}
+  const pdp=P.reduce((a,p)=>a+p[1],0);return {gpm,parts:P,pdp,set:r5(pdp),name:bmsLineName(L,rig),short:bmsShort(L),t:L.t,dia:L.t==='mon'?L.dia:0};}
+const bmsCapShare=net=>net<=150?1:net<=200?1-0.3*(net-150)/50:net<=250?0.7-0.2*(net-200)/50:0.5;   /* 100% of rating at 150 psi net, 70% at 200, 50% at 250 */
+/* the whole setup: what each gauge should read. Pure: no page, no storage. */
+function bmsCalc(s){const rig=bmsRig(s),lines=s.lines.map(L=>bmsLine(L,rig)),R={rig,lines,flags:[],notes:[]};
+  R.pump=lines.length?Math.max(...lines.map(l=>l.pdp)):0;R.pumpSet=r5(R.pump);lines.forEach(l=>{l.gated=l.set<R.pumpSet;});
+  R.flow=lines.reduce((a,l)=>a+l.gpm,0);R.keep=s.cond.cold?BMS_FILL[s.recirc]:0;R.pumpFlow=R.flow+R.keep;
+  const src=R.src={t:s.src.t};let net=R.pump,lift=1;
+  if(src.t==='hyd'){const c=BMS_CAPS[s.src.cap],S0=s.src.stat,Q=R.pumpFlow;src.hose=bmsFL(s.src.dia,Q/s.src.n,s.src.len);src.grade=s.src.grade*BMS_GRADE;
+    const res=q20=>S0-(S0-20)*Math.pow(Q/q20,1.85);src.resLo=res(c[0]);src.resHi=res(c[1]);src.lo=src.resLo-src.hose-src.grade;src.hi=src.resHi-src.hose-src.grade;
+    src.loSet=Math.max(0,r5(src.lo));src.hiSet=Math.max(0,r5(src.hi));net=R.pump-Math.max(0,src.lo);
+    if(src.hi<20)R.flags.push({id:'short',txt:'This hydrant is not likely to carry this flow. Even at the top of its range the intake is under 20 psi. Less flow, a second hydrant on another main, or a relay.'});
+    else if(src.lo<20)R.flags.push({id:'tight',txt:'Tight at the hydrant. The intake may sit near 20 psi with nothing to spare.'});}
+  else if(src.t==='tank'){src.min=R.flow?rig.tank/R.flow:0;if(R.flow>rig.ttp)R.flags.push({id:'ttp',txt:`More than the tank-to-pump line is likely to pass (about ${rig.ttp} gpm, per rig).`});}
+  else{const L=s.src.lift;lift=BMS_LIFT[L];src.lift=L;src.loss=2*BMS_SUCT[rig.suct]*Math.pow(R.pumpFlow/100,2)*0.2;src.vac=(L+src.loss/0.433)/1.13;src.vacSet=Math.round(src.vac);
+    if(src.vac>22)R.flags.push({id:'vac',txt:'Vacuum past about 22 in. Hg: expect cavitation. Less flow or less lift.'});
+    if(R.pumpFlow>rig.rated*lift)R.flags.push({id:'lift',txt:`More than this pump is likely to lift at ${L} ft: about ${Math.round(lift*100)}% of its rating (to confirm).`});}
+  R.net=net;R.cap=rig.rated*bmsCapShare(net)*lift;R.pct=R.cap?Math.round(R.pumpFlow/R.cap*100):0;
+  if(lines.length&&R.pct>100&&!R.flags.some(f=>f.id==='lift'))R.flags.push({id:'rating',txt:`This asks the pump for about ${R.pct}% of what it is rated to move at this pressure. Expect the pressure to sag. Gate a line or call another engine.`});
+  if(rig.max&&R.pumpSet>rig.max)R.flags.push({id:'max',txt:`${R.pumpSet} psi is past what this rig's governor allows (${rig.max}).`});
+  if(lines.some(l=>l.dia>=4&&l.set>185))R.flags.push({id:'ldh',txt:'Large-diameter hose is commonly limited to about 185 psi. Check the stamp on yours (to confirm).'});
+  if(s.cond.cold)R.notes.push({id:'cold',txt:`Keep water moving. Do not fully shut down a charged line: crack it or drain it. ${R.keep?`Counted here: about ${R.keep} gpm through a ${s.recirc==='open'?'wide-open':'cracked'} tank fill.`:'Nothing is counted here for water kept moving.'} Afterward: drain the pump, the drains, the gauge lines and the hose.`});
+  if(s.cond.heat)R.notes.push({id:'heat',txt:'A pump in gear with nothing flowing heats fast. When the lines shut down, crack the tank fill.'+(src.t==='draft'?' Warm water lowers what a draft can lift.':'')});
+  if(s.cond.wind&&lines.some(l=>l.t==='deck'||l.t==='mon'))R.notes.push({id:'wind',txt:`Wind ${s.cond.wind===1?'10 to 20':'over 20'} mph: expect the stream to break up and fall short. Reposition or lower the angle. More pressure does not fix it.`});
+  if(s.cond.wind&&s.cond.cold)R.notes.push({id:'windcold',txt:'Wind with cold: spray ices everything downwind, and exposed gauge lines freeze sooner.'});
+  return R;}
+const bmsSum=parts=>parts.filter(p=>Math.round(p[1])!==0).map((p,i)=>(i?(p[1]<0?' − ':' + '):(p[1]<0?'−':''))+Math.abs(Math.round(p[1]))+' '+p[0]).join('');
+const bmsMin=m=>{const t=Math.round(m*60);return Math.floor(t/60)+':'+String(t%60).padStart(2,'0');};
+
+/* ---- the screens. Built on a tap, never on a timer (rule 3). No text field anywhere: chips and steppers only. ---- */
+let BMS=null;
+const BMS_PRE={hyd2:'Hydrant · 2 lines',deck:'Deck gun',fdc:'FDC',draft:'Draft',tank:'Tank only'};
+function bmsPreset(k,s){const rig=bmsRig(s),h=()=>Object.assign({floor:1,grade:0},rig.pre[0]||bmsNewLine('hand',rig)),big=()=>Object.assign({floor:1,grade:0},rig.pre[1]||{t:'hand',dia:2.5,len:200,noz:'f250',np:rig.fog});
+  const src=t=>Object.assign({},bmsDefault().src,{t});
+  if(k==='hyd2'){s.src=src('hyd');s.lines=[h(),big()];}else if(k==='deck'){s.src=src('hyd');s.lines=[bmsNewLine('deck',rig)];}else if(k==='fdc'){s.src=src('hyd');s.lines=[bmsNewLine('fdc',rig)];}
+  else if(k==='draft'){s.src=src('draft');s.lines=[h(),big()];}else if(k==='tank'){s.src=src('tank');s.lines=[h()];}s.preset=k;return s;}
+const bmsA=o=>Object.keys(o).map(k=>` data-${k}="${String(o[k]).replace(/[^\w.\-]/g,'')}"`).join('');
+const bmsChip=(lab,o,on,cls)=>`<button class="bchip${on?' on':''}${cls?' '+cls:''}"${bmsA(o)}${on===undefined?'':` aria-pressed="${on?'true':'false'}"`}>${lab}</button>`;
+const bmsRow=(lab,inner,note)=>`<div class="blab">${lab}</div><div class="bchips">${inner}</div>${note?`<p class="bnote">${note}</p>`:''}`;
+const bmsStep=(o,f,txt,d)=>`<div class="bstep"><button${bmsA({t:'step',o,f,d:-d})} aria-label="Less">−</button><b>${txt}</b><button${bmsA({t:'step',o,f,d})} aria-label="More">+</button></div>`;
+const bmsFoot=pre=>`<p class="bfoot">${pre?pre+' ':''}${BMS_FRAME}</p>`;
+const bmsGradeTxt=g=>g===0?'Level':(g>0?'Up ':'Down ')+Math.abs(g);
+function bmsSrcTxt(s,rig){const S=s.src;return S.t==='hyd'?[`Hydrant · ${BMS_CAPS[S.cap][2].toLowerCase()} cap`,`Static ${S.stat} psi${S.statSet?'':' est.'} · tap to change`]:S.t==='draft'?['Draft',`${S.lift} ft lift · tap to change`]:['Tank only',`${bmsN(rig.tank)} gal on the rig`];}
+function bmsBuildHTML(){const s=BMS.s,rig=bmsRig(s),st=bmsSrcTxt(s,rig);
+  const hoseRow=s.src.t==='hyd'?`<div class="bhose"><span>${s.src.n===2?'Two ':''}${BMS_DIA[s.src.dia]} · ${bmsN(s.src.len)} ft${s.src.grade?' · '+bmsGradeTxt(s.src.grade).toLowerCase()+' ft':''}</span>${bmsStep('src','len','',50).replace('<b></b>','')}</div>`:'';
+  return `<div class="blab">Start from</div><div class="bchips">${Object.keys(BMS_PRE).map(k=>bmsChip(BMS_PRE[k],{t:'preset',k},s.preset===k)).join('')}</div>
+<div class="blab">Water path</div><div class="bchain">
+<button class="bnode"${bmsA({t:'edit',w:'src'})}><span class="bk">Source</span><span class="bv">${st[0]}</span><span class="bs">${st[1]}</span></button>${hoseRow}
+<button class="bnode me"${bmsA({t:'edit',w:'rig'})}><span class="bk">You</span><span class="bv">${rig.name}</span><span class="bs">${bmsN(rig.rated)} gpm pump · ${bmsN(rig.tank)} gal tank · tap to change</span></button>
+${s.lines.map((L,i)=>`<button class="bnode"${bmsA({t:'edit',w:'line',i})}><span class="bk">Discharge ${i+1}</span><span class="bv">${esc(bmsLineName(L,rig))}</span><span class="bs">${L.t==='hand'||L.t==='wye'?(L.floor>1?'Floor '+L.floor:'Ground level')+(L.grade?' · '+bmsGradeTxt(L.grade).toLowerCase()+' ft':'')+' · ':L.t==='mon'&&L.grade?bmsGradeTxt(L.grade)+' ft · ':L.t==='fdc'?`System flow about ${bmsN(L.gpm)} gpm · `:''}tap to change</span></button>`).join('')}
+${s.lines.length<6?`<div class="bhose">${bmsChip('+ Add a line',{t:'edit',w:'add'})}</div>`:''}</div>
+<div class="blab">Conditions</div><div class="bchips">${bmsChip('Below 32°F',{t:'cond',k:'cold'},s.cond.cold)}${bmsChip('Hot day',{t:'cond',k:'heat'},s.cond.heat)}${bmsChip('Wind: '+['calm','10–20','over 20'][s.cond.wind],{t:'cond',k:'wind'},s.cond.wind>0)}</div>
+${s.cond.cold?bmsRow('Water kept moving '+pcTag('sop'),['off','crack','open'].map(v=>bmsChip({off:'None',crack:'Cracked',open:'Wide open'}[v],{t:'recirc',v},s.recirc===v)).join(''),'Tank fill cracked is about 40 gpm, wide open about 150 (modeled). It is counted in what you should see.'):''}
+<button class="bgo"${bmsA({t:'scr',s:'see'})}>What should I see?</button>${bmsFoot()}`;}
+function bmsNozChips(L,rig,list){return list.map(k=>{const N=BMS_NOZ[k];return bmsChip(N.k==='fog'?`Fog ${N.gpm} @ ${L.np||rig.fog}`:N.k==='mf'?`Fog ${bmsN(N.gpm)} @ 100`:`${N.tip} tip`,{t:'set',o:'line',f:'noz',v:k},L.noz===k);}).join('');}
+function bmsEditHTML(){const s=BMS.s,rig=bmsRig(s),e=BMS.edit,set=(o,f,v)=>({t:'set',o,f,v}),done=`<button class="bgo"${bmsA({t:'scr',s:'build'})}>Done</button>`;
+  const dia=(o,f,cur,list)=>list.map(d=>bmsChip(BMS_DIA[d],set(o,f,d),cur===d)).join(''),grade=(o,cur)=>BMS_GR.map(g=>bmsChip(bmsGradeTxt(g),set(o,'grade',g),cur===g)).join('');
+  const fogP=L=>BMS_NOZ[L.noz].k==='fog'?bmsRow('Fog nozzle pressure',[100,75,50].map(v=>bmsChip(v+' psi',set('line','np',v),L.np===v)).join('')):'';
+  const floor=L=>bmsRow('Floor',bmsStep('line','floor',L.floor>1?'Floor '+L.floor:'Ground floor',1),'5 psi for each floor above the first.');
+  if(e.w==='src'){const S=s.src;return bmsRow('Water from',[['hyd','Hydrant'],['draft','Draft'],['tank','Tank only']].map(([v,l])=>bmsChip(l,set('src','t',v),S.t===v)).join(''))
+    +(S.t==='hyd'?bmsRow('Hydrant cap',Object.keys(BMS_CAPS).map(k=>bmsChip(BMS_CAPS[k][2],set('src','cap',k),S.cap===k)).join(''),`${BMS_CAPS[S.cap][2]} cap: ${BMS_CAPS[S.cap][3]} gpm at 20 psi. Not painted that way where you are? Pick the closest.`)
+      +bmsRow('Static pressure, before flowing',bmsStep('src','stat',S.stat+' psi',5),S.statSet?'Your reading.':'60 psi is a guess until you set what the gauge showed.')
+      +bmsRow('Supply hose',dia('src','dia',S.dia,[2.5,3,4,5]))+bmsRow('Lines',[1,2].map(n=>bmsChip(n===1?'One line':'Two lines',set('src','n',n),S.n===n)).join(''))
+      +bmsRow('Length',bmsStep('src','len',bmsN(S.len)+' ft',50))+bmsRow('Grade, hydrant to the rig, feet',grade('src',S.grade),'5 psi for every 10 feet.')
+      :S.t==='draft'?bmsRow('Lift, water to the pump',[5,10,15,20].map(v=>bmsChip(v+' ft',set('src','lift',v),S.lift===v)).join(''),'A pump is rated at a 10 ft lift. Higher lifts move less water.')
+      :`<p class="bnote">Tank size comes from the rig: ${bmsN(rig.tank)} gallons.</p>`)+done;}
+  if(e.w==='rig')return bmsRow('Which rig',[['e102','Engine 10-2'],['gen','Generic engine']].map(([v,l])=>bmsChip(l,set('rig','rig',v),s.rig===v)).join(''))
+    +(s.rig==='gen'?bmsRow('Pump rating, gpm',[750,1000,1250,1500,2000].map(v=>bmsChip(bmsN(v),set('rig','rated',v),s.rated===v)).join(''))+bmsRow('Tank, gallons',[500,750,1000,1500].map(v=>bmsChip(bmsN(v),set('rig','tank',v),s.tank===v)).join('')):'')
+    +`<p class="bnote">Fog nozzles start at ${rig.fog} psi on this rig. Master stream device ${rig.ms} psi. Wye or siamese ${rig.wye} psi at 350 gpm or more. Standpipe ${rig.stand} psi.</p><p class="bnote">Saved rigs with their own hose loads and their own figures come in the next release.</p>`+done;
+  if(e.w==='add')return (rig.pre.length?`<div class="blab">${rig.name}'s lines</div>`+rig.pre.map((L,i)=>`<button class="bnode"${bmsA({t:'add',p:i})}><span class="bv">${esc(bmsLineName(L,rig))}</span></button>`).join(''):'')
+    +'<div class="blab">Any line</div>'+[['hand','Handline'],['deck','Deck gun'],['mon','Ground monitor'],['wye','Two lines off a wye'],['fdc','Sprinkler FDC'],['stand','Standpipe']].map(([k,l])=>`<button class="bnode"${bmsA({t:'add',k})}><span class="bv">${l}</span></button>`).join('')
+    +'<p class="bnote">Aerials and rig-to-rig supply come in the next release.</p>'+`<button class="bgo alt"${bmsA({t:'scr',s:'build'})}>Back</button>`;
+  const L=s.lines[e.i];if(!L)return done;let h=`<p class="bhead">${esc(bmsLineName(L,rig))}</p>`;const lenRow=(lab,f)=>bmsRow(lab,bmsStep('line',f,bmsN(L[f])+' ft',50));
+  if(L.t==='hand')h+=bmsRow('Hose',dia('line','dia',L.dia,[1.5,1.75,2,2.5,3]))+lenRow('Length','len')+bmsRow('Nozzle',bmsNozChips(L,rig,BMS_HAND))+fogP(L)+floor(L)+bmsRow('Grade, feet',grade('line',L.grade));
+  else if(L.t==='deck')h+=bmsRow('Tip',bmsNozChips(L,rig,BMS_MASTER),`Master stream device: ${rig.ms} psi.`);
+  else if(L.t==='mon')h+=bmsRow('Hose to the monitor',dia('line','dia',L.dia,[2.5,3,4,5]))+bmsRow('Lines',[1,2].map(n=>bmsChip(n===1?'One line':'Two lines',set('line','n',n),L.n===n)).join(''))+lenRow('Length','len')+bmsRow('Tip',bmsNozChips(L,rig,BMS_MASTER))+bmsRow('Grade, feet',grade('line',L.grade));
+  else if(L.t==='wye')h+=bmsRow('Hose to the wye',dia('line','sdia',L.sdia,[2.5,3]))+lenRow('Length to the wye','slen')+bmsRow('Attack hose, two lines alike',dia('line','dia',L.dia,[1.5,1.75,2]))+lenRow('Length of each','len')+bmsRow('Nozzle on each',bmsNozChips(L,rig,BMS_HAND))+fogP(L)+floor(L)+bmsRow('Grade, feet',grade('line',L.grade));
+  else if(L.t==='fdc')h+=bmsRow('Pressure at the FDC',bmsStep('line','posted',L.posted+' psi',25),'150 psi unless the sign on the building says otherwise. Read the sign.')+bmsRow('System flow, a guess, gpm',[250,500,750,1000].map(v=>bmsChip(bmsN(v),set('line','gpm',v),L.gpm===v)).join(''),'Only used for the intake and the pump total.');
+  else h+=floor(L)+bmsRow('Attack hose',dia('line','dia',L.dia,[1.75,2,2.5]))+lenRow('Length','len')+bmsRow('Nozzle',bmsNozChips(L,rig,BMS_HAND))+fogP(L)+bmsRow('Hose to the FDC',dia('line','sdia',L.sdia,[2.5,3]))+bmsRow('Lines to the FDC',[1,2].map(n=>bmsChip(n===1?'One line':'Two lines',set('line','sn',n),L.sn===n)).join(''))+lenRow('Length to the FDC','slen');
+  return h+done+`<button class="bgo alt"${bmsA({t:'del',i:e.i})}>Remove this line</button>`;}
+function bmsSeeHTML(){const s=BMS.s,R=bmsCalc(s),rig=R.rig,S=R.src;if(!R.lines.length)return `<p class="bhead">Add a line first.</p><p class="bnote">The pump pressure comes from the lines you are flowing.</p><button class="bgo"${bmsA({t:'scr',s:'build'})}>Change the setup</button>${bmsFoot()}`;
+  const tile=(n,u)=>`<div class="btile"><div class="bnum${String(n).length>5?' sm':''}">${n}</div><div class="bu">${u}</div></div>`;
+  const t1=S.t==='hyd'?tile(S.loSet===S.hiSet?S.loSet:`${S.loSet}–${S.hiSet}`,'Intake psi est.'):S.t==='draft'?tile(S.vacSet,'Vacuum in. Hg est.'):tile(bmsMin(S.min),'Minutes of tank est.');
+  const srcCard=S.t==='hyd'?`<div class="bline"><span class="bnm">Intake</span><span class="bbig">${S.loSet===S.hiSet?S.loSet:`${S.loSet}–${S.hiSet}`} psi</span><span class="bhow">${BMS_CAPS[s.src.cap][2]} cap, static ${s.src.stat}${s.src.statSet?'':' est.'}, less ${Math.round(S.hose)} in the supply hose${S.grade?(S.grade>0?' and ':' plus ')+Math.abs(S.grade)+' for the grade':''}. ${s.src.statSet?'A range, because the cap color only brackets the main.':'A range until you set the static you read.'}</span></div>`
+    :S.t==='draft'?`<div class="bline"><span class="bnm">Vacuum</span><span class="bbig">${S.vacSet} in. Hg</span><span class="bhow">${S.lift} ft lift plus about ${Math.round(S.loss/0.433)} ft lost in the hard suction and strainer (modeled).</span></div>`
+    :`<div class="bline"><span class="bnm">Tank</span><span class="bbig">${bmsMin(S.min)}</span><span class="bhow">${bmsN(rig.tank)} gal ÷ ${bmsN(R.flow)} gpm. Minutes and seconds, est.</span></div>`;
+  return `<div class="blab">${rig.name} · you</div><div class="btiles">${t1}${tile(R.pumpSet,'Pump psi est.')}${tile(bmsN(R.pumpFlow),'gpm est.')}</div>
+<p class="bnote">Pump at about ${R.pct}% of its rating at this pressure.${R.keep?` The flow includes about ${R.keep} gpm kept moving.`:''}</p>
+${R.lines.map(l=>`<div class="bline"><span class="bnm">${esc(l.short)}</span><span class="bbig">${l.set} · ${bmsN(l.gpm)}</span><span class="bhow">${esc(l.name)}.<br>${bmsSum(l.parts)}. ${l.gated?`Gate this line down to ${l.set}.`:R.lines.length>1?'This line sets the pump.':''} psi · gpm, est.</span></div>`).join('')}
+<div class="blab">Water supply</div>${srcCard}
+${R.flags.map(f=>`<div class="bwarn" data-flag="${f.id}">${f.txt} <span class="best">est.</span></div>`).join('')}
+${R.notes.map(n=>`<div class="bcond ${n.id}"><b>${{cold:'Below freezing',heat:'Hot day',wind:'Wind',windcold:'Wind and cold'}[n.id]}</b> ${n.id==='cold'||n.id==='heat'?pcTag('sop'):''}<br>${n.txt}</div>`).join('')}
+<div class="brow2"><button class="bgo alt"${bmsA({t:'scr',s:'build'})}>Change the setup</button><button class="bgo alt"${bmsA({t:'scr',s:'how'})}>How figured</button></div>${bmsFoot('Estimates from standard friction-loss formulas.')}`;}
+function bmsHowHTML(){const s=BMS.s,R=bmsCalc(s),rig=R.rig,S=R.src,f1=n=>(Math.round(n*10)/10).toLocaleString('en-US'),tr=(a,b)=>`<div class="bfig"><b>${a}</b>${b}</div>`;
+  const lines=R.lines.map(l=>`<p class="bhead">${esc(l.name)}</p>${l.parts.map(p=>tr(p[0].charAt(0).toUpperCase()+p[0].slice(1),`${f1(p[1])} psi<span class="bhow">${p[2]}</span>`)).join('')}${tr('Sum',`${f1(l.pdp)} psi, set ${l.set} · ${bmsN(l.gpm)} gpm`)}`).join('');
+  const src=S.t==='hyd'?`${tr('Residual at the hydrant',`${f1(S.resLo)} to ${f1(S.resHi)} psi<span class="bhow">static − (static − 20) × (gpm ÷ gpm at 20 psi)^1.85, with ${s.src.stat} static, ${bmsN(R.pumpFlow)} gpm, and ${bmsN(BMS_CAPS[s.src.cap][0])} to ${bmsN(BMS_CAPS[s.src.cap][1])} gpm at 20 psi for a ${BMS_CAPS[s.src.cap][2].toLowerCase()} cap</span>`)}${tr('Supply hose',`${f1(S.hose)} psi<span class="bhow">${BMS_C[s.src.dia]} × (${bmsN(R.pumpFlow/s.src.n)} ÷ 100)² × (${s.src.len} ÷ 100)${s.src.n===2?', two lines each carrying half':''}</span>`)}${S.grade?tr('Grade',`${f1(S.grade)} psi<span class="bhow">${Math.abs(s.src.grade)} ft ${s.src.grade>0?'up':'down'} × 5 psi per 10 ft</span>`):''}${tr('Intake',`${f1(S.lo)} to ${f1(S.hi)} psi, shown as ${S.loSet} to ${S.hiSet}`)}`
+    :S.t==='draft'?`${tr('Lift',S.lift+' ft')}${tr('Suction loss',`${f1(S.loss)} psi, about ${f1(S.loss/0.433)} ft<span class="bhow">2 × ${BMS_SUCT[rig.suct]} × (${bmsN(R.pumpFlow)} ÷ 100)² × (20 ÷ 100): 20 ft of ${rig.suct}" hard suction, doubled for the strainer and entry (modeled)</span>`)}${tr('Vacuum',`${f1(S.vac)} in. Hg<span class="bhow">(lift + loss in feet) ÷ 1.13</span>`)}${tr('Capacity at this lift',`${Math.round(BMS_LIFT[S.lift]*100)}% of rating (to confirm)`)}`
+    :`${tr('Tank',`${bmsN(rig.tank)} gal ÷ ${bmsN(R.flow)} gpm = ${bmsMin(S.min)}`)}${tr('Tank-to-pump line',`about ${rig.ttp} gpm (per rig, to confirm)`)}`;
+  return `<p class="bnote">Every number in this tool is an estimate from the standard friction-loss formulas below. Your gauges are the truth.</p>
+<div class="blab">Your lines</div>${lines||'<p class="bnote">No lines yet.</p>'}
+<div class="blab">Pump</div>${tr('Pump pressure',`${f1(R.pump)} psi, set ${R.pumpSet}<span class="bhow">the highest line sets the pump; every other line is gated down to its own number</span>`)}${tr('Flow through the pump',`${bmsN(R.pumpFlow)} gpm${R.keep?`<span class="bhow">${bmsN(R.flow)} in the lines + ${R.keep} kept moving through the tank fill (modeled)</span>`:''}`)}${tr('Share of rating',`${R.pct}%<span class="bhow">rated ${bmsN(rig.rated)} gpm at 150 psi net, 70% at 200, 50% at 250; net here about ${Math.round(R.net)} psi${S.t==='draft'?`, times ${Math.round(BMS_LIFT[S.lift]*100)}% for the lift`:''}</span>`)}
+<div class="blab">Water supply</div>${src}
+<div class="blab">The figures behind it</div>
+${tr('Friction loss','C × (gpm ÷ 100)² × (feet ÷ 100)')}${tr('C by hose',Object.keys(BMS_C).sort((a,b)=>a-b).map(d=>`${BMS_DIA[d]} ${BMS_C[d]}`).join(' · '))}
+${tr('Smooth-bore flow','29.7 × d² × √pressure, to the nearest 5 gpm')}${tr('Nozzle pressure',`handline smooth bore 50 · master smooth bore 80 · fog ${rig.fog} on this rig, or as set on the chip`)}
+${tr('Height','5 psi per 10 feet and 5 psi per floor above the first. The exact figure is 0.434 psi per foot; 5 per 10 is the one figure used everywhere here and runs slightly high.')}
+${tr('Appliances',`master stream device ${rig.ms} psi · wye or siamese ${rig.wye} psi at 350 gpm or more · standpipe ${rig.stand} psi · sprinkler FDC 150 psi unless posted`)}
+${tr('Hydrant caps',Object.keys(BMS_CAPS).map(k=>`${BMS_CAPS[k][2].toLowerCase()} ${BMS_CAPS[k][3]}`).join(' · ')+' gpm at 20 psi. The top of blue and the bottom of red are modeled.')}
+${tr('Tank fill','cracked about 40 gpm, wide open about 150 (modeled)')}${tr('Draft','rated at a 10 ft lift; about 70% at 15 ft and 60% at 20 ft (to confirm)')}
+<p class="bnote">From standard driver/operator hydraulics as taught in fire service pump-operations texts, Freeman's smooth-bore formula, and the hydrant flow, pump rating, standpipe and FDC practice published by the NFPA. Written in our own words.</p>
+<p class="bnote">See a number a working pump operator would change? <a class="blink" href="../feedback.html?from=ctl">Send feedback</a>.</p>
+<button class="bgo"${bmsA({t:'scr',s:'see'})}>Back to the readings</button>${bmsFoot()}`;}
+function bmsRender(top){if(!BMS)return;const h=BMS.scr==='see'?bmsSeeHTML():BMS.scr==='how'?bmsHowHTML():BMS.scr==='edit'?bmsEditHTML():bmsBuildHTML();
+  $('tool-ttl').textContent=BMS.scr==='see'?'You should see':BMS.scr==='how'?'How figured':BMS.scr==='edit'?({src:'Water supply',rig:'Your rig',add:'Add a line',line:'Change the line'}[BMS.edit.w]):'Build my setup';
+  $('tool-body').innerHTML=h;if(top){$('toolov').scrollTop=0;pcCool('#tool-body button',400);}}
+function bmsSave(){const p=load();p.tool={setup:BMS.s};save(p);}
+function toolOpen(){BMS={scr:'build',edit:null,s:bmsFix((load().tool||{}).setup)};keepAwake(true);pca('ev','ctl/tool/setup-open');$('menu').classList.add('hidden');$('intro').classList.add('hidden');$('toolov').classList.remove('hidden');bmsRender(true);}
+function toolClose(){BMS=null;$('toolov').classList.add('hidden');showMenu();}
+function bmsAct(d){if(!BMS||!d)return;const s=BMS.s,a=d.t;let top=false;
+  if(a==='close'){toolClose();return;}
+  if(a==='scr'){const to=['build','see','how'].includes(d.s)?d.s:'build';if(to==='see'&&BMS.scr!=='how')pca('ev','ctl/tool/setup-see/'+s.src.t);BMS.scr=to;BMS.edit=null;top=true;}
+  else if(a==='preset'&&BMS_PRE[d.k]){bmsPreset(d.k,s);}
+  else if(a==='edit'){const w=['src','rig','add','line'].includes(d.w)?d.w:'src';if(w==='add'&&s.lines.length>=6)return;if(w==='line'&&!s.lines[+d.i])return;BMS.scr='edit';BMS.edit={w,i:+d.i||0};top=true;}
+  else if(a==='add'){if(s.lines.length>=6)return;const rig=bmsRig(s);const L=d.p!==undefined?rig.pre[+d.p]&&Object.assign({floor:1,grade:0},rig.pre[+d.p]):bmsNewLine(d.k,rig);if(!L)return;s.lines.push(L);s.preset='';BMS.scr='build';BMS.edit=null;top=true;}
+  else if(a==='del'){if(s.lines[+d.i])s.lines.splice(+d.i,1);s.preset='';BMS.scr='build';BMS.edit=null;top=true;}
+  else if(a==='cond'){if(d.k==='wind')s.cond.wind=(s.cond.wind+1)%3;else if(d.k==='cold'||d.k==='heat')s.cond[d.k]=!s.cond[d.k];}
+  else if(a==='recirc'){s.recirc=d.v;}
+  else if(a==='set'||a==='step'){const o=d.o==='src'?s.src:d.o==='rig'?s:d.o==='line'?s.lines[BMS.edit?BMS.edit.i:-1]:null;if(!o||!/^[a-z]+$/.test(d.f||''))return;
+    if(a==='set'){const was=s.rig;o[d.f]=/^-?[\d.]+$/.test(d.v)?+d.v:d.v;if(d.o==='rig'&&d.f==='rig'&&s.rig!==was){const fog=bmsRig(s).fog;s.lines.forEach(L=>{if(L.np)L.np=fog;});}/* a new rig brings its own fog pressure */}
+    else{const st=+d.d||0,v=+o[d.f]||0;o[d.f]=/len$/.test(d.f)?(st>0?(v<50?50:v+50):(v<=50?25:v-50)):v+st;if(d.o==='src'&&d.f==='stat')s.src.statSet=true;}
+    if(a==='set'&&d.o==='line'&&d.f==='noz'&&BMS_NOZ[d.v]&&BMS_NOZ[d.v].k==='fog'&&!o.np)o.np=bmsRig(s).fog;s.preset=d.o==='rig'?s.preset:'';}
+  else return;
+  const keep=s.preset;BMS.s=bmsFix(s);BMS.s.preset=BMS_PRE[keep]?keep:'';if(BMS.edit&&BMS.edit.w==='line'&&!BMS.s.lines[BMS.edit.i]){BMS.scr='build';BMS.edit=null;}bmsSave();bmsRender(top);}
+$('toolov').onclick=e=>{const b=e&&e.target&&e.target.closest&&e.target.closest('[data-t]');if(b&&!pcIsCool(b))bmsAct(b.dataset);};
+$('b-tool').onclick=toolOpen;$('tool-close').onclick=toolClose;
+
 /* ===== boot ===== */
 freshState();INST=!!load().inst;pcDrillBind();instSync();stdSync();S.camp=0;buildValves(CAMP[0].valves);refreshSwitches();modeUI();render();
 if(load().seenIntro){$('intro').classList.add('hidden');showMenu();}
 /* the home page's daily drill deep-links here: charge-the-line/?drill=friction */
 {const P=new URLSearchParams((typeof location!=='undefined'&&location.search)||'');let q=P.get('drill');if(q==='tank')q='math';/* the old Tank time link opens Pump math */if(q&&DRILLS[q]){$('intro').classList.add('hidden');drillStart(q);}
  /* the hub's Continue opens the activity itself (milestone 8): ?scn=<index> a scenario (a Real Save opens on its card), ?lesson=1 the lesson; unknown values are ignored */
+ else if(P.get('tool')==='setup'){toolOpen();}
  else{const sc=P.get('scn');if(sc!==null&&CAMP[+sc]){$('intro').classList.add('hidden');if(CAMP[+sc].real)showCase(+sc);else loadCampaign(+sc);}else if(P.get('lesson')){$('intro').classList.add('hidden');lessonStart();}}}
 let last=performance.now();
 render();setInterval(()=>{const now=performance.now();const dt=Math.min(0.5,(now-last)/1000);last=now;if(S.running)tick(dt);else if(S.active)render();/* idle on the menu: nothing moves, nothing is redrawn */},250);

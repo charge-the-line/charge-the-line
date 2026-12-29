@@ -37,7 +37,10 @@ def play_real(pg, w, idx, variant, label, need):   # a scenario played to the en
         if panel is None and pg.evaluate("S.mission>=1"): panel = pg.evaluate(OVER) + 1000 * pg.evaluate(SMALL)
         band = re.search(r'(\d+)–(\d+)', st)
         if hk and not two: band = None
-        if pg.evaluate("!!CAMP[S.camp].fillSite&&S.primed&&totalFlow()<20&&!S.fill"): pg.click('#s-fill'); pg.wait_for_timeout(300); continue   # recirculate between tankers, as a pump operator would
+        if pg.evaluate("!!CAMP[S.camp].fillSite&&S.running&&S.primed&&totalFlow()<20&&!S.fill"):   # recirculate between tankers, as a pump operator would
+            try: pg.click('#s-fill', timeout=3000)
+            except Exception: pass   # the mission ended under the tap: the result screen is handled on the next pass
+            pg.wait_for_timeout(300); continue
         if st == '': pass
         elif st.startswith('RPM mode, 1,000'):
             if pg.evaluate("S.mode") != 'rpm': pg.click('#b-rpm')
@@ -185,6 +188,32 @@ def play_bot(pg, w, idx, variant, label, need):
     ok = pg.is_visible('#done') and 'scenario complete' in pg.text_content('#done-title') and pg.evaluate('S.score') == 100 and need(pg)
     if not ok: print(label + ' run detail:', pg.evaluate("JSON.stringify({score:S.score,mission:S.mission,inc:S.incidents,step:(()=>{const m=CAMP[S.camp].missions[S.mission];const j=stepsDone.findIndex(x=>!x);return j<0?'':m.steps[j].t;})(),err:__ctl.ERR||null})"))
     rows.append((w, label + ' panel', panel if panel is not None else 99)); rows.append((w, label + ' (full, fast-forward x%d)' % ff_used, (pg.evaluate(OVER) + 1000 * pg.evaluate(SMALL)) + (0 if ok else 99)))
+def tool_check(pg, w, tag=''):   # Build my setup (2.25.0): the field tool with slow real taps on buttons found by their visible text
+    GLOVE = "[...document.querySelectorAll('#toolov button')].filter(e=>e.offsetParent!==null).filter(e=>{const r=e.getBoundingClientRect();return r.height<55.5||r.width<55.5;}).length+[...document.querySelectorAll('#toolov input,#toolov textarea,#toolov select')].length"
+    def tap(text, sel='#toolov button'):
+        loc = pg.locator(sel, has_text=re.compile(text)).first; loc.scroll_into_view_if_needed(); loc.click(delay=260); pg.wait_for_timeout(520)   # press, hold, release; then let the half-second guard clear
+    def m(): return pg.evaluate(OVER) + 1000 * pg.evaluate(SMALL) + 1000 * pg.evaluate(GLOVE)
+    pg.goto(URL); pg.wait_for_timeout(300)
+    if pg.is_visible('#b-start'): pg.click('#b-start'); pg.wait_for_timeout(200)
+    before = pg.evaluate("(()=>{const p=JSON.parse(localStorage.getItem('e102-pump-trainer')||'{}');return JSON.stringify([readiness(),(p.log||[]).length,(p.extra||[]).length,Object.keys(p.scen||{}).length]);})()")
+    pg.locator('#menu button', has_text='Build my setup').first.click(delay=260); pg.wait_for_timeout(520)
+    rows.append((w, tag + 'tool build', m() + (0 if pg.is_visible('#toolov') and not pg.is_visible('#menu') else 99)))
+    tap(r'^Hydrant · 2 lines$'); tap(r'^What should I see\?$')   # two taps to the readings
+    t = pg.inner_text('#tool-body'); want = pg.evaluate("(()=>{const R=bmsCalc(BMS.s);return [R.pumpSet,R.pumpFlow,R.src.loSet,R.src.hiSet];})()")
+    ok = ('%d\nPUMP PSI EST.' % want[0]) in t.upper() and 'GATE THIS LINE DOWN TO 80' in t.upper() and ('%d–%d' % (want[2], want[3])) in t and 'never a substitute' in t.lower()
+    rows.append((w, tag + 'tool readings (2 taps)', m() + (0 if ok else 99)))
+    tap(r'^How figured$'); rows.append((w, tag + 'tool how figured', m() + (0 if '0.434' in pg.inner_text('#tool-body') else 99))); tap(r'^Back to the readings$'); tap(r'^Change the setup$')
+    tap(r'Source', '#toolov .bnode'); rows.append((w, tag + 'tool water supply', m())); tap(r'^Draft$'); tap(r'^15 ft$'); tap(r'^Done$')
+    tap(r'Discharge 1', '#toolov .bnode'); rows.append((w, tag + 'tool line editor', m())); pg.locator('#toolov .bstep button[aria-label="More"]').first.click(delay=260); pg.wait_for_timeout(300); tap(r'^Fog 185 @ 75$'); tap(r'^Done$')
+    tap(r'^\+ Add a line$'); rows.append((w, tag + 'tool add a line', m())); tap(r'^Deck gun$', '#toolov .bnode'); tap(r'^Below 32'); tap(r'^Wide open$'); tap(r'^What should I see\?$')
+    st = pg.evaluate("JSON.stringify(BMS.s)"); R = pg.evaluate("(()=>{const R=bmsCalc(BMS.s);return [R.pumpSet,R.pumpFlow,R.src.vacSet,R.keep,R.lines.length];})()"); t = pg.inner_text('#tool-body').upper()
+    ok = '"t":"draft"' in st and '"lift":15' in st and '"len":250' in st and '"noz":"f185"' in st and R[4] == 3 and R[3] == 150 and ('%d\nVACUUM IN. HG EST.' % R[2]) in t and ('%d\nPUMP PSI EST.' % R[0]) in t and 'BELOW FREEZING' in t and 'PER DEPARTMENT SOP' in t
+    rows.append((w, tag + 'tool edited setup readings', m() + (0 if ok else 99)))
+    pg.click('#tool-close', delay=260); pg.wait_for_timeout(400); back = pg.is_visible('#menu') and not pg.is_visible('#toolov')
+    kept = pg.evaluate("(()=>{const p=JSON.parse(localStorage.getItem('e102-pump-trainer')||'{}');return !!(p.tool&&p.tool.setup&&p.tool.setup.lines.length===3)&&readiness().total===20;})()") and pg.evaluate("(()=>{const p=JSON.parse(localStorage.getItem('e102-pump-trainer')||'{}');return JSON.stringify([readiness(),(p.log||[]).length,(p.extra||[]).length,Object.keys(p.scen||{}).length]);})()") == before   # the last setup is kept; nothing moved in the training record
+    rows.append((w, tag + 'tool close, kept, not scored', (0 if back and kept else 99)))
+    pg.goto(URL + '?tool=setup'); pg.wait_for_timeout(400); rows.append((w, tag + 'tool deep link', m() + (0 if pg.is_visible('#toolov') and pg.evaluate("BMS&&BMS.s.lines.length===3") else 99)))
+    pg.evaluate("(()=>{const p=JSON.parse(localStorage.getItem('e102-pump-trainer')||'{}');delete p.tool;localStorage.setItem('e102-pump-trainer',JSON.stringify(p));})()")
 def lesson_full(pg, open_sel):   # the lesson to the end: the right answer tapped by its visible text, then Next / Finish
     pg.click(open_sel); pg.wait_for_timeout(300)
     for _ in range(40):
@@ -233,6 +262,9 @@ with sync_playwright() as p:
             if pg.is_visible('#brief-go'): pg.click('#brief-go')
             pg.wait_for_timeout(700)
             rows.append((w, pg.evaluate("CAMP[S.camp].name").split(' — ')[0][:28], (pg.evaluate(OVER)+1000*pg.evaluate(SMALL))))
+        tool_check(pg, w)
+        if w == 320:   # large text on the narrowest phone
+            pg.evaluate("localStorage.setItem('preconnect-settings',JSON.stringify({text:'large'}))"); tool_check(pg, w, 'large text '); pg.evaluate("localStorage.removeItem('preconnect-settings')")
         pg.close()
     pg = b.new_page(viewport={'width': 844, 'height': 390}, device_scale_factor=2, is_mobile=True, has_touch=True); pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.goto(URL); pg.wait_for_timeout(300)
@@ -243,6 +275,7 @@ with sync_playwright() as p:
     rows.append((844, 'daylight', (pg.evaluate(OVER)+1000*pg.evaluate(SMALL))))
     pg.click('#h-set'); pg.wait_for_timeout(200)
     rows.append((844, 'settings land', (pg.evaluate(OVER)+1000*pg.evaluate(SMALL))))
+    pg.click('#set-close'); pg.evaluate("localStorage.removeItem('preconnect-settings')"); tool_check(pg, 844, 'landscape ')
     pg.close()
     if os.environ.get('PC_ALL'):
         pg = b.new_page(viewport={'width': 390, 'height': 800}, device_scale_factor=2, is_mobile=True, has_touch=True); pg.on('pageerror', lambda e: errs.append(str(e)))

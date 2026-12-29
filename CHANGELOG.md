@@ -2,6 +2,14 @@
 
 Pump panel simulator for Engine 10-2. Plain-language history, newest first. Practice, not certification.
 
+## 2.25.0 — December 29, 2026 — Build my setup, part one
+- A new field tool on the home list: **Build my setup**. Build the setup in front of you with taps only (hydrant, draft or tank; supply hose; your rig; handlines, a deck gun, a ground monitor, wyed lines, a sprinkler FDC, a standpipe), starting from a preset.
+- **What should I see?** shows the expected intake, pump pressure and flow, each line's pressure with the sum behind it, which lines to gate down, and how hard the pump is working. A hydrant's intake is a range until you set the static pressure you read.
+- Conditions, one tap each: Below 32°F (with the water you keep moving counted in the numbers, and the cold-weather reminders marked per department SOP), Hot day, Wind.
+- **How figured** lists every formula and coefficient so a pump operator can check them.
+- It is a tool, not a scored activity: nothing is recorded, and Charge the Line still counts 20. An aid for a trained operator, never a substitute for your gauges, your SOPs or your officer.
+- Still to come: rig-to-rig chains and aerials, "Something's off", and running your setup in the simulator.
+
 ## 2.24.1 — October 18, 2026 — preconnect.org
 - Preconnect lives at https://preconnect.org, and this module at https://preconnect.org/charge-the-line/. Nothing in the app names a host: links stay relative, and the install settings (start, scope and id) are relative, so the offline copy, deep links and the new version notice work the same at the new address.
 

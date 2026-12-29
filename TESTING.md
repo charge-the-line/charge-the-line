@@ -34,9 +34,12 @@ python3 tests/browser_check.py
 | `guide` | `qa_guide.js`: every guide card complete, links valid, every penalty and decision mapped to a lesson |
 | `stress` | 600 randomized playthroughs with no failures |
 | `fuzz` | Random tapping on every button never crashes or produces NaN pressures |
+| `tool` | Build my setup (2.25.0): every expected number against a separate calculation with its own coefficients on 800 random setups, worked examples, the one grade figure, the cold-weather flows, the limits, taps only, the framing line and the estimate labels, not an activity, no timers, 6,000 random taps |
 | `voice` | One voice (milestone 5): Start · Stop and go back · Again + Home + Next everywhere, ◂ Preconnect · Feedback under every result, the EV tanker wait fast-forwards once tankers are requested, the modeled and SOP chips, tier help from the core, About and version in How to play, the hub name store, the practice-record CSV |
 
 The suite has been verified to **catch planted bugs**: removing the answer shuffle, bumping the version without the cache, and breaking the hydrant control all fail. The broken hydrant fails exactly the seven scenarios that use a hydrant.
+
+The browser check also plays **Build my setup** with slow real taps on buttons found by their text (320 px, 320 px with large text, 375, 430 and landscape) and fails on any control under 56 px, any text under the floor, anything off the edge, or a text field appearing in the tool.
 
 ## Rules learned the hard way
 
