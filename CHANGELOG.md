@@ -2,6 +2,17 @@
 
 Pump panel simulator for Engine 10-2. Plain-language history, newest first. Practice, not certification.
 
+## 2.26.0 — December 29, 2026 — Build my setup, part two
+- **More than one rig.** A setup is now a line of up to four rigs from the water to the fire. Add a rig upstream or downstream, set the hose between them, and mark which one is yours. The readings show your panel first, then every other rig's.
+- **Being fed and feeding.** A rig that is fed by another wants 50 psi at its intake by default (marked to confirm, adjustable per rig, never under 20). The rig upstream pumps the hose loss, the grade and that intake.
+- **The aerial.** Add an aerial as a line: the tip, how high it is (a height, or the extension and the angle), a piped waterway or a ladder pipe, the hose to its inlet, and who pumps the tip, you or the aerial's own pump.
+- **Supply another engine** as a quick line when you only need your own number.
+- **A reading from the gauge.** While flowing, set the intake you read and the hydrant range collapses to that hydrant, with how much more it has to give. Two supply lines, or a second hydrant on another main, are one tap.
+- **My rigs.** Save your own engines and aerials: pump rating, tank, fog pressure, preconnects, appliance figures, the intake it wants, an aerial's waterway loss and limits. Named from a type and a number pad, so nothing is typed.
+- **Saved setups.** Keep up to twelve setups on the phone and reopen them in one tap. They ride along in the hub's backup.
+- Below freezing, each rig has its own "water kept moving" setting, and what a rig upstream keeps moving is counted in what the hydrant has to give.
+- Still to come: "Something's off" (after the operators' review of its table) and running your setup in the simulator.
+
 ## 2.25.0 — December 29, 2026 — Build my setup, part one
 - A new field tool on the home list: **Build my setup**. Build the setup in front of you with taps only (hydrant, draft or tank; supply hose; your rig; handlines, a deck gun, a ground monitor, wyed lines, a sprinkler FDC, a standpipe), starting from a preset.
 - **What should I see?** shows the expected intake, pump pressure and flow, each line's pressure with the sum behind it, which lines to gate down, and how hard the pump is working. A hydrant's intake is a range until you set the static pressure you read.
