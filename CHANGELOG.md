@@ -2,6 +2,16 @@
 
 Pump panel simulator for Engine 10-2. Plain-language history, newest first. Practice, not certification.
 
+## 2.27.0 — December 29, 2026 — Build my setup, easier to find and to use
+- **Easier to find.** The Build my setup card sits right under the readiness card with its own look and a Field tool tag. The Preconnect home page has a Field tool card that opens it in one tap.
+- **The main button stays in reach.** What should I see?, Done, Back, Change setup and How figured are pinned to the bottom of the screen on every screen of the tool, so they never have to be scrolled to.
+- **Clearer cards.** The build screen opens with one line that says what to do. Every card carries an arrow. The hose between two rigs is a button that opens that hose.
+- **Units beside every number** on the readings: 145 psi · 815 gpm.
+- **Your work is protected.** A preset or a saved setup no longer replaces a setup you built by hand without a second tap, and removing a line, a rig or a preconnect takes two taps.
+- Saving, saved setups and My rigs sit together at the end of the build screen; saved setups also show at the top once you have one.
+- **More apparatus to pick from.** Beside Engine 10-2 and the generic engine: a 1,500 gpm engine, a 2,000 gpm engine, a tanker, a quint and a mini pumper; and for aerials a 75 ft ladder, a 100 ft ladder and a 100 ft tower. They carry typical figures, marked to confirm, and no maker's name.
+- **Customize.** One tap copies the rig or aerial you picked into My rigs and opens it, so you change a few figures instead of starting from a blank. My rigs also offers "Or start from a typical rig".
+
 ## 2.26.0 — December 29, 2026 — Build my setup, part two
 - **More than one rig.** A setup is now a line of up to four rigs from the water to the fire. Add a rig upstream or downstream, set the hose between them, and mark which one is yours. The readings show your panel first, then every other rig's.
 - **Being fed and feeding.** A rig that is fed by another wants 50 psi at its intake by default (marked to confirm, adjustable per rig, never under 20). The rig upstream pumps the hose loss, the grade and that intake.
