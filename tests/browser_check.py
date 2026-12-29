@@ -199,7 +199,7 @@ def tool_check(pg, w, tag=''):   # Build my setup (2.27.0): the field tool with 
     if pg.is_visible('#b-start'): pg.click('#b-start'); pg.wait_for_timeout(200)
     before = pg.evaluate(REC)
     pg.locator('#menu button', has_text='Build my setup').first.click(delay=260); pg.wait_for_timeout(520)
-    PIN = "(()=>{const b=document.querySelector('#toolov .bact');if(!b)return false;const r=b.getBoundingClientRect(),o=document.getElementById('toolov');return o.scrollHeight>o.clientHeight+80&&Math.abs(r.bottom-innerHeight)<2&&r.top>innerHeight/2;})()"   # the main button is pinned to the bottom of the screen while there is more to scroll
+    PIN = "(()=>{const b=document.querySelector('#toolov .bact');if(!b)return false;const r=b.getBoundingClientRect(),o=document.getElementById('toolov');return o.scrollHeight>o.clientHeight+80&&innerHeight-r.bottom>=-1&&innerHeight-r.bottom<48&&r.top>innerHeight/2;})()"   # the main button is pinned to the bottom of the screen (inside the overlay's edge padding) while there is more to scroll
     row('tool build', pg.is_visible('#toolov') and not pg.is_visible('#menu') and 'Tap a card to change it' in pg.inner_text('#tool-hint')); row('tool main button pinned', pg.evaluate(PIN) and pg.inner_text('#toolov .bact').strip().upper() == 'WHAT SHOULD I SEE?')
     tap(r'^Hydrant · 2 lines$'); tap(r'^What should I see\?$')   # two taps to the readings
     t = pg.inner_text('#tool-body'); want = pg.evaluate("(()=>{const R=bmsCalc(BMS.s,BMS.map),M=R.me;return [M.pumpSet,M.pumpFlow,R.src.loSet,R.src.hiSet];})()")
