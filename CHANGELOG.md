@@ -2,6 +2,16 @@
 
 Pump panel simulator for Engine 10-2. Plain-language history, newest first. Practice, not certification.
 
+## 2.28.0 — December 29, 2026 — Build my setup, calmer
+Max, after testing: "it is a lot, in your face. A little overwhelming." Same tool, same numbers, a quieter screen.
+- **A calmer look.** The tool now wears the app's own soft look: dark cards with thin edges, rounded corners, sentence case, and one yellow button per screen. A selected chip is tinted and outlined, not a solid block.
+- **The bold look is still there for the sun.** Set Contrast to Daylight (or High) in Settings and the tool turns white on black with thick edges and capitals, as before. The setup screen says where that switch is.
+- **The setup screen shows the setup.** The water path, then three rows: Conditions, Start from a preset, Save or open a setup. Presets, conditions, saving and My rigs each open a short screen of their own. Ten buttons where there were twenty-seven.
+- **More options.** Each line, hose and rig shows what is usually changed (hose, length, nozzle) and folds the rest (floor, grade, two lines, the aerial's waterway, a rig's appliance figures, Customize) behind "+ More options". A screen opens unfolded when one of those is in use, so nothing set is hidden.
+- **Simpler readings.** Your three numbers, then each line with its pressure, its flow and one instruction ("Gate this line down to 80", "This line sets the pump"). Each other rig is one card. The sums moved to How figured, one tap away.
+- **One thing per screen.** The supply hose, a reading from the gauge, and adding a rig each have their own short screen. A reading can be set from the readings as well as from the water supply.
+- Every control is still at least 56 px, nothing is typed, every number is still labeled an estimate, and the framing line is on the setup, the readings and How figured.
+
 ## 2.27.0 — December 29, 2026 — Build my setup, easier to find and to use
 - **Easier to find.** The Build my setup card sits right under the readiness card with its own look and a Field tool tag. The Preconnect home page has a Field tool card that opens it in one tap.
 - **The main button stays in reach.** What should I see?, Done, Back, Change setup and How figured are pinned to the bottom of the screen on every screen of the tool, so they never have to be scrolled to.
